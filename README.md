@@ -91,11 +91,6 @@ I'm **Mohammad Saad Khan Pathan** — a Computer Science diploma student, self-t
   <a href="https://blonde-omega.vercel.app"><b>Live Demo</b></a>
 </p>
 
-<a href="https://github.com/Pathan623/voice-control-saad-">
-  <img src="assets/projects/voice-control.svg" alt="Voice Control Assistant — student project. Flask-powered desktop voice assistant with Jarvis wake word, speech recognition, spoken replies, Gemini responses and Windows controls; Python, Flask, Gemini API and gTTS." width="100%" />
-</a>
-<p><a href="https://github.com/Pathan623/voice-control-saad-"><b>Repository</b></a></p>
-
 <img src="assets/projects/ai-chatbot.svg" alt="AI Chatbot — details soon. Full write-up, tech stack, repository link and demo to be added." width="100%" />
 <p><b>Repository:</b> to be added · <b>Demo:</b> to be added</p>
 

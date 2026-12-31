@@ -84,17 +84,6 @@ const projects = [
     link: 'blonde-omega.vercel.app',
   },
   {
-    file: 'voice-control.svg',
-    title: 'Voice Control Assistant',
-    kicker: 'AI · PYTHON',
-    status: 'STUDENT PROJECT',
-    statusColor: '#A78BFA',
-    accent: ['#8B5CF6', '#22D3EE'],
-    description: 'Flask-powered desktop voice assistant with a "Jarvis" wake word, speech recognition, spoken replies, Gemini responses and Windows controls.',
-    stack: ['Python', 'Flask', 'Gemini API', 'gTTS'],
-    link: 'github.com/Pathan623/voice-control-saad-',
-  },
-  {
     file: 'ai-chatbot.svg',
     title: 'AI Chatbot',
     kicker: 'MORE PROJECT',
