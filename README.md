@@ -54,7 +54,7 @@ I'm **Mohammad Saad Khan Pathan** — a Computer Science diploma student, self-t
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Pathan623&theme=github_dark" width="49%" alt="Most-used languages by commit" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Pathan623&hide_border=true&background=0D1117&border=0D1117&stroke=30363D&ring=8B5CF6&fire=22D3EE&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B5CF6&sideLabels=8B5CF6&dates=8B949E" width="65%" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=Pathan623&hide_border=true&background=0D1117&border=0D1117&stroke=30363D&ring=8B5CF6&fire=22D3EE&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B5CF6&sideLabels=8B5CF6&dates=8B949E&disable_animations=true" width="65%" alt="GitHub contribution streak" />
 </p>
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pathan623&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=22D3EE&area=true&area_color=8B5CF6&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
