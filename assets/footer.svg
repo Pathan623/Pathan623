@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="160" viewBox="0 0 1280 160" fill="none" role="img" aria-labelledby="footer-title">
+  <title id="footer-title">Let's build something meaningful — Mohammad Saad Khan Pathan</title>
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1280" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#0A0D14"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#8B5CF6"/>
+      <stop offset="0.7" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="fglow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1180 20) rotate(140) scale(360 240)">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="160" rx="22" fill="url(#fbg)"/>
+  <rect width="1280" height="160" rx="22" fill="url(#fglow)"/>
+  <rect x="1" y="1" width="1278" height="158" rx="21" stroke="#1F2937" stroke-width="1.5"/>
+  <rect x="40" y="0" width="1200" height="2" fill="url(#fline)"/>
+  <text x="64" y="52" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="12" letter-spacing="2.2" fill="#8B5CF6">// LET'S CONNECT</text>
+  <text x="64" y="96" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#F8FAFC">Let's build something meaningful.</text>
+  <text x="64" y="130" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="12" fill="#475569">Designed &amp; built by Mohammad Saad Khan Pathan</text>
+  <text x="1216" y="78" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="13.5" fill="#94A3B8">msaadkhanpathan0786@gmail.com</text>
+  <text x="1216" y="104" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="13.5" fill="#A5B4FC">github.com/Pathan623</text>
+</svg>

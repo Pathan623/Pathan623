@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="282" viewBox="0 0 1200 282" fill="none" role="img" aria-labelledby="title-0 desc-0">
+  <title id="title-0">Tuck — ACTIVE · v0.8.4</title>
+  <desc id="desc-0">A 4-agent coded-session hub for OpenCode, Claude Code, Codex &amp; Antigravity. Lives in your screen notch and mirrors live sessions to Android. Stack: Rust, Tauri, TypeScript, Kotlin, Android. github.com/Pathan623/tuck</desc>
+  <defs>
+    <linearGradient id="bg-0" x1="0" y1="0" x2="1200" y2="282" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#0A0E16"/>
+    </linearGradient>
+    <radialGradient id="glow-0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1120 10) rotate(140) scale(430 320)">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-0" x1="0" y1="34" x2="0" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="280" rx="22" fill="url(#bg-0)"/>
+  <rect x="1" y="1" width="1198" height="280" rx="22" fill="url(#glow-0)"/>
+  <rect x="1" y="1" width="1198" height="280" rx="22" stroke="#1F2937" stroke-width="1.5"/>
+  <rect x="6" y="34" width="4" height="214" rx="2" fill="url(#accent-0)"/>
+  <text x="52" y="52" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="12" letter-spacing="2.2" fill="#8B5CF6">01 / FEATURED PROJECT</text>
+  <rect x="991" y="29" width="157" height="28" rx="14" fill="#34D399" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.35"/>
+  <circle cx="1007" cy="43" r="3.5" fill="#34D399"/>
+  <text x="1018" y="47.5" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="11.5" letter-spacing="1" fill="#34D399">ACTIVE · v0.8.4</text>
+  <text x="52" y="112" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Tuck</text>
+  <text x="52" y="150" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="18" fill="#94A3B8">A 4-agent coded-session hub for OpenCode, Claude Code, Codex &amp; Antigravity. Lives in your screen</text>
+  <text x="52" y="176" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="18" fill="#94A3B8">notch and mirrors live sessions to Android.</text>
+  <rect x="52" y="208" width="57" height="30" rx="8" fill="#0B1220" stroke="#1F2937"/><text x="65" y="228" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="13" fill="#CBD5E1">Rust</text><rect x="117" y="208" width="65" height="30" rx="8" fill="#0B1220" stroke="#1F2937"/><text x="130" y="228" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="13" fill="#CBD5E1">Tauri</text><rect x="190" y="208" width="103" height="30" rx="8" fill="#0B1220" stroke="#1F2937"/><text x="203" y="228" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="13" fill="#CBD5E1">TypeScript</text><rect x="301" y="208" width="72" height="30" rx="8" fill="#0B1220" stroke="#1F2937"/><text x="314" y="228" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="13" fill="#CBD5E1">Kotlin</text><rect x="381" y="208" width="80" height="30" rx="8" fill="#0B1220" stroke="#1F2937"/><text x="394" y="228" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="13" fill="#CBD5E1">Android</text>
+  <text x="1148" y="228" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace" font-size="13" fill="#A5B4FC">github.com/Pathan623/tuck →</text>
+</svg>
